@@ -1,9 +1,6 @@
 # WELCOME TO MY GITHUB PAGE! 🚀
 
-👋 Xin chào! Mình là Đăng Vũ, sinh viên Khoa học Máy tính năm 3.
-🏆 Mình có nền tảng tư duy thuật toán vững chắc từ thời học sinh (Cựu học sinh giỏi Tin học cấp Tỉnh chuyên C++).
-🎯 Hiện tại, mình đang tập trung nghiên cứu sâu vào các lĩnh vực: Machine Learning, Natural Language Processing (NLP), Large Language Models (LLMs), và AI Model Deployment (RAG Pipeline).
-
+👋 Xin chào! Mình là Đăng Vũ
 ### 📬 How to reach me:
 - **LinkedIn:** [https://www.linkedin.com/in/%C4%91%C4%83ng-v%C5%A9-0821b0204/](https://linkedin.com)
 - **Email:** [vd08112k5@gmail.com](mailto:vd08112k5@gmail.com)
@@ -39,16 +36,6 @@
 ---
 
 ### 📁 Featured Projects / Dự án nổi bật:
-<p align="left">
-  <!-- Dự án 1: Màu giống ô QuickDraw (theme=radical) -->
-  <a href="https://github.com/danggvuu/machine_learning-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=danggvuu&repo=machine_learning-&theme=radical" alt="Job Level Classifier" width="49%" />
-  </a>
-  <!-- Dự án 2: Màu giống ô ASCII-generator (theme=merko) -->
-  <a href="https://github.com/danggvuu/NLP-class-fake-news-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=danggvuu&repo=NLP-class-fake-news-&theme=merko" alt="Fake News Classifier" width="49%" />
-  </a>
-</p>
 
 ---
 
